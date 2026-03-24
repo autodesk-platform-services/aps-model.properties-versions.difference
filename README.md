@@ -1,4 +1,4 @@
-# BIM 360/ACC Model Properties API: Compare Versions - Nodejs
+# Forma Model Properties API: Compare Versions - Nodejs
 
 [![Node.js](https://img.shields.io/badge/Node.js-14.0-blue.svg)](https://nodejs.org/)
 [![npm](https://img.shields.io/badge/npm-6.14-blue.svg)](https://www.npmjs.com/)
@@ -29,11 +29,11 @@ This sample demonstrates the use case of comparing two versions of a model by **
 ## Prerequisites
 
 1. **APS Account**: Learn how to create a APS Account, activate subscription and create an app at [this tutorial](https://aps.autodesk.com/tutorials/#/account/). For this new app, use **http://localhost:3000/api/aps/callback/oauth** as Callback URL. Finally take note of the **Client ID**, **Client Secret** and Callback URL.
-2. **BIM 360 or ACC Account**: must be Account Admin to add the app integration. [Learn about provisioning](https://forge.autodesk.com/blog/bim-360-docs-provisioning-forge-apps). 
-3. Upload two model versions to one folder in BIM360 or ACC.
+2. **Forma Account**: must be Account Admin to add the app integration. [Learn about provisioning](https://forge.autodesk.com/blog/bim-360-docs-provisioning-forge-apps). 
+3. Upload two model versions to one folder in Forma.
 4. **Node.js**: basic knowledge with [**Node.js**](https://nodejs.org/en/).
 5. Basic knowledge with **html5**,**JavaScript**, **css**,**jQuery**, **bootstrap**. 
-6. Basic knowledge with **Data Management API with BIM 360 or ACC**,and **Viewer SDK**.
+6. Basic knowledge with **Data Management API with Forma**,and **Viewer SDK**.
 7. **ngrok**: Routing tool, [download here](https://ngrok.com/)
  
 ## Running locally
