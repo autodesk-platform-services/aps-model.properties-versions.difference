@@ -23,7 +23,7 @@
     "powerbi-client": "^2.8.0",
     "rimraf": "^3.0.0",
     "route-async": "^1.0.5",
-    "socket.io": "2.2.0",
+    "socket.io": "^2.5.1",
     "superagent": "^5.1.0",
     "tiny-async-pool": "^1.2.0",
     "unzip": "^0.1.11"
